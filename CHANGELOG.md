@@ -2,6 +2,13 @@
 
 All notable changes to Muz. Newest first.
 
+## 1.0.91 — 2026-12-14
+
+### 🛠 Improved
+- Try androidVr, androidMusic and mweb clients when the first three are refused
+- YouTube now rejects the android, ios and tv clients for some videos
+- (unplayable / 403). Add three fallback client combos after them.
+
 ## 1.0.90 — 2026-12-14
 
 ### 🛠 Improved
