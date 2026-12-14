@@ -2,6 +2,14 @@
 
 All notable changes to Muz. Newest first.
 
+## 1.0.90 — 2026-12-14
+
+### 🛠 Improved
+- Show per-client reason when download formats fail to load
+- _getManifest now records why each YouTube client combo (android, ios, tv)
+- failed and throws one error listing them. The download options sheet shows
+- that detail under the generic message so the real cause is visible.
+
 ## 1.0.89 — 2026-11-09
 
 ### ✨ New
